@@ -4,6 +4,8 @@ A small task list in Go, using only the standard library (`net/http` and `html/t
 
 There's no JavaScript and no build step. The "New task" dialog is a `<dialog>`, each row's menu is a popover, and every action is a plain form post, so it all works with JavaScript turned off.
 
+A walkthrough of what's in here: [alloyhtml.com/articles/go-html-template-css](https://alloyhtml.com/articles/go-html-template-css/).
+
 ## Run it
 
 ```
